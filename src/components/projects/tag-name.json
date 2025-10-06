@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_projects_tag_names",
+  "info": {
+    "displayName": "tagName"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
